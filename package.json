@@ -8,7 +8,9 @@
     "build": "vite build && cp -r dist/* .",
     "lint": "eslint .",
     "preview": "vite preview",
-    "start": "serve -s dist -l 3000"
+    "start": "serve -s dist -l 3000",
+    "test": "node scripts/run-tests.mjs",
+    "audit:db": "node scripts/auditoria-somente-leitura.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.105.4",
